@@ -15,5 +15,8 @@
 
 ![Провал теста TestMeterToKilometer](images/test_fail.png)
 
+## Вариант 1. Конвертер массы (`MassConverter`)
+ 
+![Вывод BasicUT с режимом mass](images/app_mass.png)
 
-
+![Вывод BasicUTRunner для 14 тестов](images/tests_mass.png)
